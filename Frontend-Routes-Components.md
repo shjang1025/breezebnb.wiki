@@ -1,4 +1,42 @@
-* `/`
-    * 
-    * 
-    * 
+* `/login`
+    * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/users`
+    * `AllUsers`
+* `/users/new`
+    * `CreateUser`
+* `/users/:id`
+    * `UserDetails`
+* `/users/:id/likes`
+    * `LikedRooms`
+* `/rooms`
+    * `AllRooms`
+* `/rooms/:id`
+    * `RoomDetails`
+* `/users/:user_id/rooms`
+    * `UserRooms`
+* `/users/:user_id/rooms/new`
+    * `CreateRoom`
+* `/users/:user_id/rooms/:id/edit`
+    * `EditRoom`
+* `/reviews`
+    * `AllReviews`
+* `/users/:user_id/reviews`
+    * `UserReviews`
+* `/rooms/:room_id/reviews`
+    * `RoomReviews`
+* `/rooms/:room_id/reviews/new`
+    * `CreateReview`
+* `/reviews/:id/edit`
+    * `EditReview`
+* `/reservations`
+    * `AllReservations`
+* `/reservations/:id`
+    * `ReservationDetails`
+* `/users/:user_id/reservations`
+    * `UserReservations`
+* `/users/:user_id/reservations/new`
+    * `CreateReservation`
+* `/users/:user_id/reservations/:id/edit`
+    * `EditReservation`
