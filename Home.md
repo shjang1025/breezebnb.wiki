@@ -5,3 +5,5 @@ Breezebnb enables travelers to book unique accommodations and cool places all ov
 + [Feature List](https://github.com/shjang1025/breezebnb/wiki/Feature-List)
 + [Schema](https://github.com/shjang1025/breezebnb/wiki/Schema)
 + [Sample State](https://github.com/shjang1025/breezebnb/wiki/Sample-State)
++ [Frontend Routes and Components](https://github.com/shjang1025/breezebnb/wiki/Frontend-Routes-Components)
++ [Backend Routes](https://github.com/shjang1025/breezebnb/wiki/Backend-Routes)
